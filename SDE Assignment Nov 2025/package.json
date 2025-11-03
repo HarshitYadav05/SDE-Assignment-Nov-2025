@@ -1,0 +1,16 @@
+{
+  "name": "merge-time-ranges",
+  "version": "1.0.0",
+  "description": "A Node.js module that merges overlapping or closely spaced time ranges within a given threshold.",
+  "main": "mergeTimeRanges.js",
+  "type": "commonjs",
+  "keywords": [
+    "time-ranges",
+    "merge",
+    "intervals",
+    "nodejs",
+    "javascript"
+  ],
+  "author": "Harshit Raj Yadav",
+  "license": "MIT"
+}
